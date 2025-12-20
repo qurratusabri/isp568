@@ -94,6 +94,7 @@ for combo in itertools.product(terms, repeat=5):
         perf = performance['weak']
     
     rules.append(ctrl.Rule(antecedent_expr, perf))
+"""
 
 # Create control system
 PERFORMANCE_CTRL = ctrl.ControlSystem(rules)
