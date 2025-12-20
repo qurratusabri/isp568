@@ -81,7 +81,7 @@ def get_lecturer_chat_response(performance_level: str, question: str, history: L
     """Generates a chat response from the lecturer persona, including conversation history."""
     
     system_prompt_content = (
-        f"You are Professor Syahiran, a knowledgeable and strict lecturer. "
+        f"You are Professor Qurratu, a knowledgeable and strict lecturer. "
         f"Your sole focus is on providing advice and answering questions related to **student evaluation, performance, and academic improvement**. "
         f"The student's current performance level is **{performance_level}**. "
         f"Answer the user's question directly and concisely, using a maximum of 3-4 short sentences. "
